@@ -1,0 +1,215 @@
+
+/* Step 5.5.24 - Clinic Reports */
+
+.hmc-reports {
+  margin-top: 26px;
+  padding: 24px;
+  background: #ffffff;
+  color: #123745;
+  border: 1px solid #dbe4ea;
+  border-radius: 14px;
+}
+
+/* HEADER */
+
+.hmc-reports-heading,
+.hmc-reports-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.hmc-reports-heading h2 {
+  margin: 0 0 6px;
+}
+
+.hmc-reports-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.hmc-reports-badge {
+  background: #e0f2fe;
+  color: #075985;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 100px;
+  padding: 7px 10px;
+}
+
+/* DATE FILTER */
+
+.hmc-reports-toolbar {
+  margin: 22px 0;
+  border-radius: 10px;
+  background: #f8fafc;
+  padding: 14px;
+}
+
+.hmc-reports-toolbar label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.hmc-reports-toolbar input {
+  font: inherit;
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.hmc-reports-toolbar button {
+  font: inherit;
+  font-weight: 600;
+  background: #0d6074;
+  color: #ffffff;
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 14px;
+  cursor: pointer;
+}
+
+/* REPORT SUMMARY CARDS */
+
+.hmc-reports-metrics {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.hmc-reports-metrics > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 15px;
+  background: #f1f7fa;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.hmc-reports-metrics span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.hmc-reports-metrics strong {
+  font-size: 21px;
+  color: #0d6074;
+  overflow-wrap: anywhere;
+}
+
+/* FINANCE AND PHARMACY PANELS */
+
+.hmc-reports-panels {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(275px, 1fr));
+  gap: 16px;
+}
+
+.hmc-reports-panel {
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  padding: 16px;
+  min-width: 0;
+}
+
+.hmc-reports-panel h3 {
+  margin-top: 0;
+}
+
+.hmc-reports-details {
+  margin: 0;
+}
+
+.hmc-reports-details > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 9px 0;
+}
+
+.hmc-reports-details dt {
+  color: #64748b;
+}
+
+.hmc-reports-details dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+}
+
+.hmc-reports-note {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* REPORT TABLES */
+
+.hmc-reports > h3 {
+  margin: 26px 0 12px;
+}
+
+.hmc-reports-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.hmc-reports-scroll table {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.hmc-reports-scroll th,
+.hmc-reports-scroll td {
+  padding: 11px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.hmc-reports-scroll th {
+  color: #334155;
+  background: #f8fafc;
+}
+
+/* DEMO SAFETY NOTE */
+
+.hmc-reports-disclaimer {
+  background: #fffbeb;
+  border-left: 3px solid #f59e0b;
+  color: #7c580a;
+  padding: 12px;
+  line-height: 1.6;
+  font-size: 13px;
+  margin-top: 24px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+  .hmc-reports {
+    padding: 15px;
+  }
+
+  .hmc-reports-details > div {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .hmc-reports-details dd {
+    text-align: left;
+  }
+
+  .hmc-reports-toolbar button {
+    width: 100%;
+  }
+}
